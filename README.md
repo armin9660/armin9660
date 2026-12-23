@@ -1,5 +1,11 @@
 ## Hi there 👋
+  I am a junior Front-end developer currently trying to learn and make progress in Css.
+  here you can see some of my challenges and projects
+  **Stack:** HTML CSS
 
+  ## My profiles
+  Front-end mentor:[see my front-end mentor profile](https://www.frontendmentor.io/profile/armin9660).
+    
 <!--
 **armin9660/armin9660** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
